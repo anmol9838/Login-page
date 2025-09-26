@@ -1,0 +1,121 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+}
+
+header{
+    background-color: black;
+    color: white;
+    padding: 20px 30px;
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+}
+
+.hero{
+    width: 100%;
+    height: 90vh;
+    background: url("bg.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.logo{
+    font-size: 1.5rem;
+    font-weight: bolder;
+}
+
+nav .nav-link{
+    display: flex;
+    gap: 30px;
+}
+
+nav .nav-link a{
+    color: white;
+    text-decoration: none;
+    font-size: 600;
+    font-weight: 1rem;
+}
+
+.login{
+    background-color: orange;
+    padding: 6px 25px;
+    border: 0;
+    outline: none;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.login-form{
+    display: none;
+    position: absolute;
+    top: 25%;
+    left: 40%;
+    background-color: white;
+    padding: 20px 25px;
+    width: 100%;
+    max-width: 340px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+}
+
+.login-form input{
+width: 100%;
+margin: 12px 0;
+border: 1px solid black;
+padding: 12px 10px;
+font-size: 1rem;
+}
+
+.login-form .submit-btn{
+    color: white;
+    width: 100%;
+    padding: 12px 20px;
+    background-color: orange;
+    border: 0;
+    margin: 20px 0;
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.login-form .submit-btn:hover{
+    background-color: black;
+}
+
+.register{
+    text-align: center;
+    font-size: 1rem;
+}
+
+.cls-btn{
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    background: none;
+    border:0;
+    font-size: 1rem;
+    cursor: pointer;
+}
+footer{
+    background-color: #222f3d;
+    color: white;
+    padding: 10px 30px;
+}
+
+@media only Screen and (max-width:768px){
+    nav.nav-link{
+        display: none;
+    }
+    .login-form{
+        left:10%;
+    }
+}
